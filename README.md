@@ -123,7 +123,7 @@ Expected status: `201`.
 
 ## Learning Outcomes
 
-Interns practice REST, HTTP methods, Flask routing, JSON, requests, Pandas, CSV/API integration, validation, SQLAlchemy, MySQL and pytest.
+practice REST, HTTP methods, Flask routing, JSON, requests, Pandas, CSV/API integration, validation, SQLAlchemy, MySQL and pytest.
 
 ## Production extensions
 
